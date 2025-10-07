@@ -1,0 +1,106 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background-color: #f0f8ff;
+}
+
+header {
+  background-color: #1d3557;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+nav {
+  background-color: aquamarine;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a{
+  color: #1d3557;
+  text-decoration: none;
+  margin: 20px;
+  font-weight: bold;
+  font-family: sans-serif;
+}
+
+nav a:hover {
+  text-decoration: none;
+  color: red;
+  zoom: 110%;
+  box-shadow: 2px 2px 2px gray;
+}
+
+.hero {
+  height: 400px;
+  text-align: center;
+  padding: 15px;
+  background-image: url('airport\ photo.webp');
+  background-size: cover;
+  color: rgb(57, 42, 58);
+  font-weight: bold;
+}
+
+.button {
+  background-color: #2d5d79;
+  color: whitesmoke;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  
+}
+
+.button:hover {
+  background-color: #457b9d;
+  zoom: 110%;
+  box-shadow: 3px 3px 4px aquamarine;
+}
+
+section {
+  padding: 50px;
+  text-align: center;
+  background-color: whitesmoke;
+}
+
+form {
+  display: inline-block;
+  background-color: #96cfdd;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 5px 5px 5px rgba(35, 86, 196, 0.674);
+  width: 90%;
+  max-width: 400px;
+  text-align: left;
+}
+
+form input, form textarea, form select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 2px solid #2d30e3;
+}
+
+form button {
+  background-color: #1d3557;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+form button:hover {
+  background-color: #457b9d;
+  zoom: 104%;
+}
+
+footer {
+  background-color: #1d3557;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
